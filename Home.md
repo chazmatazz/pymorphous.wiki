@@ -15,29 +15,28 @@ The PyMorphous runtime adapts the concept of fields and the nbr function from MI
 The primary developers of MIT Proto are Jacob Beal and Jonathan Bachrach. Complete credits for MIT Proto can be found here.
 
 ## Examples
-``` from pymorphous.core import *
+``` 
+from pymorphous.core import *
 
 class IntHood(Device): """ calculate the number of neighbors of the current device, and display it as a red LED """ def step(self): self.red = self.sum_hood(self.nbr(1))
 
-spawn_cloud(klass=IntHood) ```
+spawn_cloud(klass=IntHood) 
+```
 
-``` from pymorphous.core import * import random
+``` 
+from pymorphous.core import * import random
 
 class GradientDemo(Device): """ Display the distance from a few randomly selected devices """ def setup(self): self.senses[0] = random.random() < 0.01 self.gradient = self.Gradient(self)
 
 def step(self):
     self.red = self.senses[0]
     self.green = self.gradient.value(self.senses[0])
-spawn_cloud(klass=GradientDemo) ```
+spawn_cloud(klass=GradientDemo) 
+```
 
 ## Running the Simulator
-See Installation for installation instructions. Then try: python run_pymorphous.py examples/consensus.py
+See Installation for installation instructions. Then try: `python run_pymorphous.py examples/consensus.py`
 
 See also the QuickStart. When you are done with that, see ThinkingInPyMorphous.
 
-## Slideshow
-<wiki:gadget url="http://pymorphous.googlecode.com/hg/presentation_gadget.xml" border="0" width="550" height="451" />
-
-## Slides from compilers class.
-
-<wiki:gadget url="http://www.ohloh.net/p/486773/widgets/project_partner_badge.xml" height="53" border="0"/>
+[Slideshow](https://docs.google.com/presentation/d/1Qj6OwTpf1jylKiaMqnqaEoHUwDbMGt4FmUoC39H1bys/present?slide=id.i0)
