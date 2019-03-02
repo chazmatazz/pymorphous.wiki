@@ -51,7 +51,7 @@ There are two types of neighborhood functions: functions that create fields (e.g
 
 * nbr(expr): Returns a field mapping neighbors to their values of expr.
 * nbr_range, nbr_angle, nbr_lag, nbr_vec: return a field of distances, bearings, time lags, and vectors to neighbors, respectively (NotImplemented: nbr_angle and nbr_vec.)
-min_hood(field), max_hood(field), all_hood(field), any_hood(field), sum_hood(field): summarize a field into a scalar that is, respectively, minimum, maximum, for-all, existence, and sum over the values of the field (NotImplemented: all_hood, any_hood.)
+* min_hood(field), max_hood(field), all_hood(field), any_hood(field), sum_hood(field): summarize a field into a scalar that is, respectively, minimum, maximum, for-all, existence, and sum over the values of the field (NotImplemented: all_hood, any_hood.)
 * map_hood(map, field): NotImplemented.
 
 ### Sensors and Actuators
