@@ -2,7 +2,7 @@
 Even though PyMorphous is Python, it's a big jump to change how you're thinking and really take advantage of PyMorphous's continuous space/time model. This tutorial will hopefully help you make that jump.
 
 ## Credits
-This manual adapts Thinking in Proto to PyMorphous. Thinking in Proto was written for MIT Proto, created by the Space Time Programming Group at MIT. The primary developers of MIT Proto are Jacob Beal and Jonathan Bachrach. Complete credits for MIT Proto can be found here.
+This manual adapts Thinking in Proto to PyMorphous. Thinking in Proto was written for MIT Proto, created by the Space Time Programming Group at MIT. The primary developers of MIT Proto are Jacob Beal and Jonathan Bachrach. Complete credits for MIT Proto can be found on the Proto website.
 
 ## Details
 ### How to Use This Tutorial
