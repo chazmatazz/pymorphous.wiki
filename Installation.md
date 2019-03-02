@@ -16,20 +16,24 @@ Testing
 You must have a working Python (2.6 or 2.7). Then install NumPy and test in the Python interpreter:
 
 ```
-import numpy a = numpy.array([0,0,0]) a array([0, 0, 0])
+import numpy 
+a = numpy.array([0,0,0]) a array([0, 0, 0])
 
 ```
 
 Then install SciPy and test in the Python interpreter:
 
 ```
-import scipy scipy.version.version '0.9.0' 
+import scipy 
+scipy.version.version '0.9.0' 
 ```
 
 Then install PyOpenGL, and test in the Python interpreter:
 
 ```
-import OpenGL.GL import OpenGL.GLU import OpenGL.GLUT 
+import OpenGL.GL 
+import OpenGL.GLU 
+import OpenGL.GLUT 
 ```
 
 You can also run the tests that come with PyOpenGL.
