@@ -17,16 +17,21 @@ You must have a working Python (2.6 or 2.7). Then install NumPy and test in the 
 
 ```
 import numpy 
-a = numpy.array([0,0,0]) a array([0, 0, 0])
+a = numpy.array([0,0,0]) 
+a
 
 ```
+
+This should print `array([0, 0, 0])`
 
 Then install SciPy and test in the Python interpreter:
 
 ```
 import scipy 
-scipy.version.version '0.9.0' 
+scipy.version.version 
 ```
+
+This should print `'0.9.0'`
 
 Then install PyOpenGL, and test in the Python interpreter:
 
