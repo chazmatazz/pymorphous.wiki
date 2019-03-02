@@ -7,8 +7,7 @@ PyMorphous programs will run in a simulator (Windows, Mac OS X, Linux) as well a
 In addition to being licensed under the LGPLv3, the PyMorphous graphics engines and some examples are additionally available under the MIT License. See LicenseInformation and individual files for more information.
 
 ## Simulator Video
-[Video](https://www.youtube.com/watch?feature=player_embedded&v=UgCXVvSalzg)
-![](http://img.youtube.com/vi/UgCXVvSalzg/0.jpg)
+[![](https://img.youtube.com/vi/UgCXVvSalzg/0.jpg)](https://www.youtube.com/watch?feature=player_embedded&v=UgCXVvSalzg)
 
 ## Relationship to prior work
 The PyMorphous runtime adapts the concept of fields and the nbr function from MIT Proto, created by the Space Time Programming Group at MIT. The simulator adapts the behavior of the MIT Proto simulator, as specified in the MIT Proto documentation. Additional information is available in LicenseInformation.
