@@ -4,7 +4,7 @@ PyMorphous is a spatial computing library and runtime for Python. See [Runtime D
 PyMorphous programs will run in a simulator (Windows, Mac OS X, Linux) as well as on the Atmel AVR XMEGA (and possibly other microcontrollers). The simulator works now; hardware support is progressing (see [Hardware Runtime](https://github.com/chazmatazz/pymorphous/wiki/Hardware-Runtime) for implementation details).
 
 ## License Information
-In addition to being licensed under the LGPLv3, the PyMorphous graphics engines and some examples are additionally available under the MIT License. See LicenseInformation and individual files for more information.
+In addition to being licensed under the LGPLv3, the PyMorphous graphics engines and some examples are additionally available under the MIT License. See [License Information](https://github.com/chazmatazz/pymorphous/wiki/License-Information) and individual files for more information.
 
 ## Simulator Video
 [![](https://img.youtube.com/vi/UgCXVvSalzg/0.jpg)](https://www.youtube.com/watch?feature=player_embedded&v=UgCXVvSalzg)
