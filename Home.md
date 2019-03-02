@@ -37,6 +37,6 @@ spawn_cloud(klass=GradientDemo)
 ## Running the Simulator
 See [Installation](https://github.com/chazmatazz/pymorphous/wiki/Installation) for installation instructions. Then try: `python run_pymorphous.py examples/consensus.py`
 
-See also the QuickStart. When you are done with that, see [Thinking In Pymorphous](https://github.com/chazmatazz/pymorphous/wiki/Thinking-in-Pymorphous).
+See also the [Quick Start](https://github.com/chazmatazz/pymorphous/wiki/Quick-Start). When you are done with that, see [Thinking In Pymorphous](https://github.com/chazmatazz/pymorphous/wiki/Thinking-in-Pymorphous).
 
 [Slideshow](https://docs.google.com/presentation/d/1Qj6OwTpf1jylKiaMqnqaEoHUwDbMGt4FmUoC39H1bys/present?slide=id.i0)
