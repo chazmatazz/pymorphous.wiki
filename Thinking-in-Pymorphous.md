@@ -6,7 +6,7 @@ This manual adapts Thinking in Proto to PyMorphous. Thinking in Proto was writte
 
 ## Details
 ### How to Use This Tutorial
-This tutorial assumes that you are comfortable writing programs in Python. Furthermore, we assume that you have installed PyMorphous. If not, see Installation.
+This tutorial assumes that you are comfortable writing programs in Python. Furthermore, we assume that you have installed PyMorphous. If not, see [Installation](https://github.com/chazmatazz/pymorphous/wiki/Installation).
 
 ## Beginning PyMorphous
 Spatial computing is a rapidly expanding field of technology. A spatial computer is a collection of computational devices distributed through physical space, in which the difficulty of moving information between any two devices is strongly dependent on the distance between them, and the "functional goals" of the system are generally defined in terms of the systems spatial structure. -- Thinking in Proto
