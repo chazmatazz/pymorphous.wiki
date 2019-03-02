@@ -10,7 +10,7 @@ PyMorphous requires Python 2.6 or 2.7 and
 
 For installation, see Hints below.
 
-Install PyMorphous from source. Then, onto the QuickStart.
+Install PyMorphous from source. Then, onto the [Quick Start](https://github.com/chazmatazz/pymorphous/wiki/Quick-Start).
 
 Testing
 You must have a working Python (2.6 or 2.7). Then install NumPy and test in the Python interpreter:
