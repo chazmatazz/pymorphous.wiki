@@ -6,7 +6,7 @@ PyMorphous requires Python 2.6 or 2.7 and
 * PyOpenGL 
 * PySide
 * Pillow 
-* Optional: FFmpeg for video creation with make_video.py
+* Optional: FFmpeg for video creation with `make_video.py`
 
 For installation, see Hints below.
 
